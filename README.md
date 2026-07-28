@@ -1,11 +1,11 @@
-# Palace Pal（繁中移植版 · TC12） / Traditional-Chinese Port
+# Palace Pal（繁中移植版 · TC13） / Traditional-Chinese Port
 
 > 顯示死者迷宮系列副本的陷阱與被詛咒的寶藏可能位置。<br>
 > Shows possible trap & Accursed Hoard locations in deep dungeons.
 
-**繁體中文**：這是 **[Palace Pal](https://github.com/PunishXIV/PalacePal)** 的繁體中文客戶端移植版，對應 **FFXIV 7.1 / yanmucorp Dalamud API12（.NET 9）**。本專案僅做相容性移植，**非官方、非原作維護**；所有原始功能與設計著作權歸原作者 **Liza Carvelli (Puni.sh)**。
+**繁體中文**：這是 **[Palace Pal](https://github.com/PunishXIV/PalacePal)** 的繁體中文客戶端移植版，對應 **FFXIV 7.20 / yanmucorp Dalamud API13（.NET 9）**。本專案僅做相容性移植，**非官方、非原作維護**；所有原始功能與設計著作權歸原作者 **Liza Carvelli (Puni.sh)**。
 
-**English**: A Traditional-Chinese-client port of **[Palace Pal](https://github.com/PunishXIV/PalacePal)** targeting **FFXIV 7.1 / yanmucorp Dalamud API12 (.NET 9)**. Compatibility port only — **unofficial and not maintained by the original author**. All original work © **Liza Carvelli (Puni.sh)**.
+**English**: A Traditional-Chinese-client port of **[Palace Pal](https://github.com/PunishXIV/PalacePal)** targeting **FFXIV 7.20 / yanmucorp Dalamud API13 (.NET 9)**. Compatibility port only — **unofficial and not maintained by the original author**. All original work © **Liza Carvelli (Puni.sh)**.
 
 ---
 
@@ -17,7 +17,7 @@ Shows possible trap and Accursed Hoard locations in Palace of the Dead, Heaven-o
 
 ## 需要的前置插件 / Required plugins
 
-- **Splatoon (TC12)** — 用於繪製畫面標記 / required to render on-screen draws（本插件庫提供 / available in this repo）
+- **Splatoon (TC13)** — 用於繪製畫面標記 / required to render on-screen draws（本插件庫提供 / available in this repo）
 
 ## 安裝 / Installation
 
@@ -28,7 +28,7 @@ Shows possible trap and Accursed Hoard locations in Palace of the Dead, Heaven-o
    ```
    https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
    ```
-4. 輸入 `/xlplugins`，搜尋 **Palace Pal (TC12)** → 安裝 → 啟用。
+4. 輸入 `/xlplugins`，搜尋 **Palace Pal (TC13)** → 安裝 → 啟用。
 
 **English**
 1. Launch the Traditional-Chinese client with **XIVTCLauncher**.
@@ -37,14 +37,14 @@ Shows possible trap and Accursed Hoard locations in Palace of the Dead, Heaven-o
    ```
    https://raw.githubusercontent.com/lilasrepo/DalamudPlugins/main/pluginmaster.json
    ```
-4. Type `/xlplugins`, search **Palace Pal (TC12)** → Install → Enable.
+4. Type `/xlplugins`, search **Palace Pal (TC13)** → Install → Enable.
 
 ## 對應版本 / Compatibility
 
 | 項目 / Item | 版本 / Version |
 |---|---|
-| 遊戲 / Game | FFXIV 7.1（繁中客戶端 / TC client） |
-| Dalamud | yanmucorp API12（.NET 9） |
+| 遊戲 / Game | FFXIV 7.20（繁中客戶端 / TC client） |
+| Dalamud | yanmucorp API13（.NET 9） |
 | 移植自上游 / Ported from upstream | v4.15.0.0 |
 
 ## 原作與授權 / Credits & License
