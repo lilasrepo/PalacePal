@@ -101,8 +101,19 @@ namespace Pal.Client.DependencyInjection
             if (Svc.ClientState.ClientLanguage == ClientLanguage.Japanese) return @"^地下(\d+)階";
             if (Svc.ClientState.ClientLanguage == ClientLanguage.German) return @"^Ebene (\d+) betreten!";
             if (Svc.ClientState.ClientLanguage == ClientLanguage.French) return @"^Sous-sol (\d+)";
-            if (Svc.ClientState.ClientLanguage == (ClientLanguage)4) return @"^地下(\d+)层";
-            throw new Exception("Invalid client language: " + Svc.ClientState.ClientLanguage);
+            // porting-note(api13): api13's ClientLanguage added Korean=6 and TraditionalChinese=7, and the
+            // TC client now reports TraditionalChinese where api12 reported ChineseSimplified(4). The old
+            // `throw` therefore fired inside ChatService's constructor and failed the whole plugin
+            // ("Pal.Client.Plugin: Async load failed" / "Invalid client language: TraditionalChinese").
+            // The character class also accepts 層: upstream's pattern is Simplified (层) because it was
+            // written for the CN client, so even under api12 -- where TC merely *selected* this branch --
+            // it could not have matched Traditional game text.
+            // RUNTIME-VERIFY: confirm floor changes are detected in a Deep Dungeon on TC.
+            if (Svc.ClientState.ClientLanguage is ClientLanguage.ChineseSimplified
+                or ClientLanguage.ChineseTraditional or ClientLanguage.TraditionalChinese)
+                return @"^地下(\d+)[层層]";
+            // Never throw: an unmatched language must degrade this one feature, not fail plugin load.
+            return @"^Floor (\d+)";
 
         }
 

@@ -1,7 +1,7 @@
 ﻿{
     "Name": "Palace Pal",
     "Author": "Liza Carvelli (Puni.sh)",
-    "DalamudApiLevel": 12,
+    "DalamudApiLevel": 13,
     "AssemblyVersion": "4.15.0.0",
     "Punchline": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.",
     "Description": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
