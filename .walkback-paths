@@ -1,0 +1,9 @@
+# Pinned 2026-08-01: PalacePal promoted to the TC-managed-<Version> set.
+# Reason: the plugin carries a TC-only fix that upstream will never ship a version bump for
+# (the GitInfo local-identity leak, commit 336e4b26 — GitThisAssembly=false in the TC_forward
+# Directory.Build.props). Without a pin, take-theirs resets <Version> to upstream's value on every
+# refresh, the release re-clobbers the same v<ver>-TC13 tag, and installed clients are never
+# offered the update (the frozen-version trap — FORWARD_PORT_REFERENCE.md §0 Layer 1/2/3).
+# Pinning the shipping csproj is Layer 3; it makes Layer-2 auto-bump and `plugin_update.py bump`
+# apply to this plugin.
+Pal.Client/Pal.Client.csproj
