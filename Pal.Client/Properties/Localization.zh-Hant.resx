@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="PalaceOfTheDead" xml:space="preserve">
+    <value>死者宮殿</value>
+  </data>
+  <data name="HeavenOnHigh" xml:space="preserve">
+    <value>天之御柱</value>
+  </data>
+  <data name="EurekaOrthos" xml:space="preserve">
+    <value>正統優雷卡</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>儲存</value>
+  </data>
+  <data name="SaveAndClose" xml:space="preserve">
+    <value>儲存並關閉</value>
+  </data>
+  <data name="Error_FirstTimeSetupRequired" xml:space="preserve">
+    <value>請先完成初始設定。</value>
+  </data>
+  <data name="Error_LoadFailed" xml:space="preserve">
+    <value>無法載入插件：{0}</value>
+  </data>
+  <data name="Error_WrongRepository" xml:space="preserve">
+    <value>請從官方儲存庫 {0} 安裝此插件，才能繼續使用。</value>
+  </data>
+  <data name="Command_pal_HelpText" xml:space="preserve">
+    <value>開啟設定視窗</value>
+  </data>
+  <data name="Command_pal_UnknownSubcommand" xml:space="preserve">
+    <value>「{1}」的子指令「{0}」未知。</value>
+  </data>
+  <data name="Command_pal_stats_CurrentFloor" xml:space="preserve">
+    <value>開啟設定視窗中的「除錯」分頁，即可查看目前所在樓層的統計資料。</value>
+  </data>
+  <data name="Command_pal_stats_UnableToFetchStatistics" xml:space="preserve">
+    <value>無法取得統計資料。</value>
+  </data>
+  <data name="Error_CommandFailed" xml:space="preserve">
+    <value>無法執行指令：{0}</value>
+  </data>
+  <data name="ConnectionSuccessful" xml:space="preserve">
+    <value>連線成功。</value>
+  </data>
+  <data name="ConnectionError_NotOnline" xml:space="preserve">
+    <value>您目前處於離線狀態。</value>
+  </data>
+  <data name="ConnectionError_OldVersion" xml:space="preserve">
+    <value>您的 Palace Pal 版本已過期，請使用插件安裝程式更新插件。</value>
+  </data>
+  <data name="ConnectionError_CreateAccountFailed" xml:space="preserve">
+    <value>無法建立帳號（{0}）。</value>
+  </data>
+  <data name="ConnectionError_CreateAccountReturnedNoId" xml:space="preserve">
+    <value>嘗試建立帳號後未取得帳號 ID。</value>
+  </data>
+  <data name="ConnectionError_InvalidAccountId" xml:space="preserve">
+    <value>帳號 ID 無效。</value>
+  </data>
+  <data name="ConnectionError_LoginFailed" xml:space="preserve">
+    <value>無法登入（{0}）。</value>
+  </data>
+  <data name="ConnectionError_LoginReturnedNoToken" xml:space="preserve">
+    <value>沒有可用的登入資訊。</value>
+  </data>
+  <data name="ConnectionError_CouldNotConnectToServer" xml:space="preserve">
+    <value>無法連線至伺服器：{0}</value>
+  </data>
+  <data name="ConfigTab_DeepDungeons" xml:space="preserve">
+    <value>深層迷宮</value>
+  </data>
+  <data name="Config_Traps_Show" xml:space="preserve">
+    <value>顯示陷阱</value>
+  </data>
+  <data name="Config_Traps_Color" xml:space="preserve">
+    <value>陷阱顏色</value>
+  </data>
+  <data name="Config_Traps_HideImpossible" xml:space="preserve">
+    <value>隱藏不在目前樓層的陷阱</value>
+  </data>
+  <data name="Config_Traps_HideImpossible_ToolTip" xml:space="preserve">
+    <value>使用魔陶器：全景時，只會顯示實際的陷阱位置，其他陷阱都會隱藏。
+使用魔陶器：咒印解除時，所有陷阱都會隱藏。</value>
+  </data>
+  <data name="Config_HoardCoffers_Show" xml:space="preserve">
+    <value>顯示埋藏的寶藏</value>
+  </data>
+  <data name="Config_HoardCoffers_Color" xml:space="preserve">
+    <value>埋藏的寶藏顏色</value>
+  </data>
+  <data name="Config_HoardCoffers_HideImpossible" xml:space="preserve">
+    <value>隱藏不在目前樓層的埋藏的寶藏</value>
+  </data>
+  <data name="Config_HoardCoffers_HideImpossible_ToolTip" xml:space="preserve">
+    <value>使用魔陶器：感知寶藏時，只會顯示實際的埋藏的寶藏位置，其他（可能的）埋藏的寶藏都會隱藏。</value>
+  </data>
+  <data name="Config_SilverCoffer_Show" xml:space="preserve">
+    <value>顯示銀寶箱位置</value>
+  </data>
+  <data name="Config_SilverCoffers_ToolTip" xml:space="preserve">
+    <value>顯示目前樓層附近的銀寶箱（裝備強化與魔石）。
+此資訊不會與其他玩家同步，也不會在樓層或探索之間儲存。</value>
+  </data>
+  <data name="Config_SilverCoffer_Color" xml:space="preserve">
+    <value>銀寶箱顏色</value>
+  </data>
+  <data name="Config_SilverCoffer_Filled" xml:space="preserve">
+    <value>填滿繪製</value>
+  </data>
+  <data name="Config_GoldCoffer_Show" xml:space="preserve">
+    <value>顯示金寶箱位置</value>
+  </data>
+  <data name="Config_GoldCoffers_ToolTip" xml:space="preserve">
+    <value>顯示目前樓層附近的金寶箱（內含魔陶器）。
+此資訊不會與其他玩家同步，也不會在樓層或探索之間儲存。</value>
+  </data>
+  <data name="Config_GoldCoffer_Color" xml:space="preserve">
+    <value>金寶箱顏色</value>
+  </data>
+  <data name="Config_GoldCoffer_Filled" xml:space="preserve">
+    <value>填滿繪製</value>
+  </data>
+  <data name="ConfigTab_Community" xml:space="preserve">
+    <value>社群</value>
+  </data>
+  <data name="Config_TestConnection" xml:space="preserve">
+    <value>測試連線</value>
+  </data>
+  <data name="Config_TestConnection_Connecting" xml:space="preserve">
+    <value>測試中...</value>
+  </data>
+  <data name="ConfigTab_Import" xml:space="preserve">
+    <value>匯入</value>
+  </data>
+  <data name="Config_ImportExplanation1" xml:space="preserve">
+    <value>若您無法連線至伺服器，或不想分享自己的發現，可以使用匯出檔。</value>
+  </data>
+  <data name="Config_ImportExplanation2" xml:space="preserve">
+    <value>匯出檔（目前）為手動產生，只包含 5 人以上遇到過的陷阱與埋藏的寶藏。因此較高樓層的涵蓋範圍可能很零散，但常被探索的樓層（例如死者宮殿 51-60、天之御柱 21-30）會較為完整。</value>
+  </data>
+  <data name="Config_ImportExplanation3" xml:space="preserve">
+    <value>若您處於連線狀態，匯入檔案不會有明顯效果。</value>
+  </data>
+  <data name="Config_ImportDownloadLocation" xml:space="preserve">
+    <value>匯出檔可從 {0} 取得（*.pal 檔案）。</value>
+  </data>
+  <data name="Config_Import_VisitGitHub" xml:space="preserve">
+    <value>前往 GitHub</value>
+  </data>
+  <data name="Config_SelectImportFile" xml:space="preserve">
+    <value>要匯入的檔案：</value>
+  </data>
+  <data name="Config_SelectImportFile_Hint" xml:space="preserve">
+    <value>*.pal 檔案的路徑</value>
+  </data>
+  <data name="Config_StartImport" xml:space="preserve">
+    <value>開始匯入</value>
+  </data>
+  <data name="Config_UndoImportExplanation1" xml:space="preserve">
+    <value>您上次於 {0} 匯入，加入了 {1} 的陷阱／埋藏的寶藏資料庫（建立於 {2:d}）。</value>
+  </data>
+  <data name="Config_UndoImportExplanation2" xml:space="preserve">
+    <value>若您認為那是個錯誤，可以移除所有僅存在於匯入檔中的位置（您自己見過的位置不會變更）。</value>
+  </data>
+  <data name="Config_UndoImport" xml:space="preserve">
+    <value>復原匯入</value>
+  </data>
+  <data name="ConfigTab_Export" xml:space="preserve">
+    <value>匯出</value>
+  </data>
+  <data name="Config_ExportSource" xml:space="preserve">
+    <value>匯出 {0} 的所有標記：</value>
+  </data>
+  <data name="Config_Export_SaveAs" xml:space="preserve">
+    <value>另存為：</value>
+  </data>
+  <data name="Config_StartExport" xml:space="preserve">
+    <value>開始匯出</value>
+  </data>
+  <data name="ConfigTab_Renderer" xml:space="preserve">
+    <value>繪製器</value>
+  </data>
+  <data name="Config_SelectRenderBackend" xml:space="preserve">
+    <value>選擇標記使用的繪製後端：</value>
+  </data>
+  <data name="Config_Renderer_Splatoon_Hint" xml:space="preserve">
+    <value>預設，需要安裝 Splatoon</value>
+  </data>
+  <data name="Config_Renderer_Simple" xml:space="preserve">
+    <value>簡易</value>
+  </data>
+  <data name="Config_Renderer_Simple_Hint" xml:space="preserve">
+    <value>實驗性</value>
+  </data>
+  <data name="Config_Splatoon_DrawCircles" xml:space="preserve">
+    <value>在自身周圍繪製陷阱與寶箱範圍圈</value>
+  </data>
+  <data name="ConfigTab_Debug" xml:space="preserve">
+    <value>除錯</value>
+  </data>
+  <data name="Config_Debug_NotInADeepDungeon" xml:space="preserve">
+    <value>您目前不在深層迷宮中。</value>
+  </data>
+  <data name="Statistics" xml:space="preserve">
+    <value>統計資料</value>
+  </data>
+  <data name="Statistics_InstanceName" xml:space="preserve">
+    <value>副本名稱</value>
+  </data>
+  <data name="Statistics_Traps" xml:space="preserve">
+    <value>陷阱</value>
+  </data>
+  <data name="Statistics_HoardCoffers" xml:space="preserve">
+    <value>埋藏的寶藏</value>
+  </data>
+  <data name="Explanation_1" xml:space="preserve">
+    <value>Pal Palace 會顯示可能的陷阱與埋藏的寶藏位置。</value>
+  </data>
+  <data name="Explanation_2" xml:space="preserve">
+    <value>為此，使用魔陶器揭示陷阱或寶箱位置時，會儲存您所看到的位置。</value>
+  </data>
+  <data name="Explanation_3" xml:space="preserve">
+    <value>理想情況下，我們希望找出遊戲中所有可能的陷阱與寶箱位置，但單靠一人非常繁瑣。51-60 層有超過 300 個陷阱位置與超過 290 個寶箱位置，而且我們不確定該地圖是否已完整。較高樓層的探索次數自然較少，讓單人繪製地圖更加困難。</value>
+  </data>
+  <data name="Explanation_4" xml:space="preserve">
+    <value>您可以決定是否與社群分享您發現的陷阱與寶箱，同時也能看到其他玩家發現的寶箱。此設定可隨時變更。我們的伺服器絕不會收到任何與您的 FFXIV 角色或帳號相關的資料。</value>
+  </data>
+  <data name="Config_UploadMyDiscoveries_ShowOtherTraps" xml:space="preserve">
+    <value>上傳我的發現，並顯示其他玩家發現的陷阱與寶箱</value>
+  </data>
+  <data name="Config_NeverUploadDiscoveries_ShowMyTraps" xml:space="preserve">
+    <value>不上傳我的發現，僅顯示我自己發現的陷阱與寶箱</value>
+  </data>
+  <data name="Agreement_Warning1" xml:space="preserve">
+    <value>雖然這不是自動化功能，您仍極有可能違反服務條款。</value>
+  </data>
+  <data name="Agreement_Warning2" xml:space="preserve">
+    <value>隊伍中的其他玩家永遠能看到您站立／行走的位置。</value>
+  </data>
+  <data name="Agreement_Warning3" xml:space="preserve">
+    <value>因此，請避免在遊戲中提及，也不要分享影片／截圖。</value>
+  </data>
+  <data name="Agreement_UsingThisOnMyOwnRisk" xml:space="preserve">
+    <value>我了解使用此插件的風險由我自行承擔。</value>
+  </data>
+  <data name="Agreement_ViewPluginAndServerSourceCode" xml:space="preserve">
+    <value>檢視插件與伺服器原始碼</value>
+  </data>
+  <data name="Agreement_PickOneOption" xml:space="preserve">
+    <value>請選擇上方其中一個選項。</value>
+  </data>
+  <data name="ImportCompleteStatistics" xml:space="preserve">
+    <value>已匯入 {0} 個新的陷阱位置與 {1} 個新的埋藏的寶藏位置。</value>
+  </data>
+  <data name="Error_ImportFailed" xml:space="preserve">
+    <value>匯入失敗：{0}</value>
+  </data>
+  <data name="Error_ImportFailed_IncompatibleVersion" xml:space="preserve">
+    <value>匯入失敗：版本不相容。</value>
+  </data>
+  <data name="Error_ImportFailed_InvalidFile" xml:space="preserve">
+    <value>匯入失敗：檔案無效。</value>
+  </data>
+  <data name="pnAccursed Hoard" xml:space="preserve">
+    <value>埋藏的寶藏</value>
+  </data>
+  <data name="pnAccursed Hoard Outline Colour" xml:space="preserve">
+    <value>埋藏的寶藏輪廓顏色</value>
+  </data>
+  <data name="pnBronze Coffer color" xml:space="preserve">
+    <value>銅寶箱顏色</value>
+  </data>
+  <data name="pnMimic Coffer color" xml:space="preserve">
+    <value>銅寶箱擬態怪陷阱顏色</value>
+  </data>
+  <data name="pnMimic Help" xml:space="preserve">
+    <value>只能偵測到前期樓層組的銅寶箱中的擬態怪。</value>
+  </data>
+  <data name="pnCoffers" xml:space="preserve">
+    <value>寶箱</value>
+  </data>
+  <data name="pnCommon settings" xml:space="preserve">
+    <value>通用設定</value>
+  </data>
+  <data name="pnDisplay Bronze Treasure Coffer Locations" xml:space="preserve">
+    <value>顯示銅寶箱位置</value>
+  </data>
+  <data name="pnDisplay Passages" xml:space="preserve">
+    <value>顯示通道</value>
+  </data>
+  <data name="pnDisplay Potential Accursed Hoard Coffer Locations" xml:space="preserve">
+    <value>顯示可能的埋藏的寶藏位置</value>
+  </data>
+  <data name="pnDisplay Potential Accursed Hoard Coffer Locations Help" xml:space="preserve">
+    <value>顯示曾發現埋藏的寶藏的所有位置。</value>
+  </data>
+  <data name="pnDisplay Potential Trap Locations" xml:space="preserve">
+    <value>顯示可能的陷阱位置</value>
+  </data>
+  <data name="pnDisplay Potential Trap Locations Help" xml:space="preserve">
+    <value>顯示隱形地板陷阱的可能位置</value>
+  </data>
+  <data name="pnDraw Traps Filled" xml:space="preserve">
+    <value>填滿繪製陷阱</value>
+  </data>
+  <data name="pnHide Accursed Hoard Locations on Intuition Use" xml:space="preserve">
+    <value>使用感知寶藏時隱藏埋藏的寶藏位置</value>
+  </data>
+  <data name="pnHide Accursed Hoard Locations on Intuition Use Help" xml:space="preserve">
+    <value>使用魔陶器：感知寶藏後，在找到埋藏的寶藏之前，停止繪製可能的埋藏的寶藏位置。</value>
+  </data>
+  <data name="pnHide Traps on Safety/Sight Use" xml:space="preserve">
+    <value>使用咒印解除／全景時隱藏陷阱</value>
+  </data>
+  <data name="pnHide Traps on Safety/Sight Use Help" xml:space="preserve">
+    <value>透過魔陶器：全景或咒印解除揭示／解除陷阱後，停止繪製此樓層實際上不存在的可能陷阱。</value>
+  </data>
+  <data name="pnHighlight When Activated" xml:space="preserve">
+    <value>啟動時強調顯示</value>
+  </data>
+  <data name="pnHighlight When Activated Help" xml:space="preserve">
+    <value>預設情況下，通道只會以輪廓與文字標籤標示，啟用此選項後還會加上明亮的綠色填滿。</value>
+  </data>
+  <data name="pnPassages" xml:space="preserve">
+    <value>通道</value>
+  </data>
+  <data name="pnText overlay font scale" xml:space="preserve">
+    <value>文字疊加顯示字型縮放</value>
+  </data>
+  <data name="pnTrap Outline Colour" xml:space="preserve">
+    <value>陷阱輪廓顏色</value>
+  </data>
+  <data name="pnTraps" xml:space="preserve">
+    <value>陷阱</value>
+  </data>
+  <data name="pnText overlay" xml:space="preserve">
+    <value>文字疊加顯示</value>
+  </data>
+  <data name="pnExit Outline Colour" xml:space="preserve">
+    <value>出入口輪廓顏色</value>
+  </data>
+</root>
