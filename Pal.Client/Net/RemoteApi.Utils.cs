@@ -1,5 +1,4 @@
-﻿using System;
-using Dalamud.Logging;
+using System;
 using Grpc.Core;
 using System.Net.Security;
 using System.Security.Cryptography.X509Certificates;

@@ -57,7 +57,7 @@ namespace Pal.Client
             IChatGui chatGui,
             IFramework framework)
         {
-            P = this;
+            P = this; TcMenu.Init(pluginInterface);
             ECommonsMain.Init(pluginInterface, this, Module.SplatoonAPI, Module.DalamudReflector);
             PunishLibMain.Init(pluginInterface, Name);
             new TickScheduler(delegate

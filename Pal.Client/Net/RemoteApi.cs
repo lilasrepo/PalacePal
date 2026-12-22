@@ -1,4 +1,3 @@
-﻿using Dalamud.Logging;
 using Grpc.Net.Client;
 using Microsoft.Extensions.Logging;
 using System;

@@ -1,0 +1,16 @@
+{
+  "project": "Pal.Client",
+  "hook": {
+    "file": "Pal.Client/Plugin.cs",
+    "after": "P = this;",
+    "expr": "pluginInterface"
+  },
+  "Punchline": {
+    "en": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.",
+    "zh": "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。"
+  },
+  "Description": {
+    "en": "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.",
+    "zh": "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。\n\n需要 Splatoon 才能在畫面上顯示標記。"
+  }
+}

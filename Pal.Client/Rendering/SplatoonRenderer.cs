@@ -1,4 +1,4 @@
-﻿using Dalamud.Plugin;
+using Dalamud.Plugin;
 using ECommons;
 using ECommons.Reflection;
 using ECommons.Schedulers;
@@ -16,7 +16,6 @@ using Pal.Client.DependencyInjection;
 using Pal.Client.Floors;
 using Pal.Common;
 using ECommons.DalamudServices;
-using Dalamud.Logging;
 using Dalamud.Plugin.Services;
 
 namespace Pal.Client.Rendering

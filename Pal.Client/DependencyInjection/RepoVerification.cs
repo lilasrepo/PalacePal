@@ -1,5 +1,4 @@
-﻿using Dalamud.Game.Gui;
-using Dalamud.Logging;
+using Dalamud.Game.Gui;
 using Dalamud.Plugin;
 using Microsoft.Extensions.Logging;
 using Pal.Client.Extensions;

@@ -1,5 +1,4 @@
-﻿using System.Reflection.Metadata;
-using Dalamud.Logging;
+using System.Reflection.Metadata;
 using Microsoft.Extensions.Logging;
 
 namespace Pal.Client.Scheduled
