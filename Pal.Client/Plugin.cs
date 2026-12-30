@@ -70,7 +70,7 @@ namespace Pal.Client
                 _framework = framework;
 
                 // set up the current UI language before creating anything
-                Localization.Culture = new CultureInfo(_pluginInterface.UiLanguage == "tw" ? "zh-Hant" : _pluginInterface.UiLanguage); // TC: Dalamud "tw" is not a .NET culture name
+                Localization.Culture = new CultureInfo(_pluginInterface.UiLanguage is "tw" or "zh" ? "zh-Hant" : _pluginInterface.UiLanguage); // TC: Dalamud "tw" is not a .NET culture name
 
                 _commandManager.AddHandler("/pal", new CommandInfo(OnCommand)
                 {
@@ -211,7 +211,7 @@ namespace Pal.Client
         {
             _logger.LogInformation("Language set to '{Language}'", languageCode);
 
-            Localization.Culture = new CultureInfo(languageCode == "tw" ? "zh-Hant" : languageCode); // TC: Dalamud "tw" is not a .NET culture name
+            Localization.Culture = new CultureInfo(languageCode is "tw" or "zh" ? "zh-Hant" : languageCode); // TC: Dalamud "tw" is not a .NET culture name
             _windowSystem!.Windows.OfType<ILanguageChanged>()
                 .Each(w => w.LanguageChanged());
         }

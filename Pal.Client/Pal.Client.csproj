@@ -4,7 +4,7 @@
     <PropertyGroup>
         <Authors>Liza Carvelli (Puni.sh)</Authors>
         <AssemblyName>PalacePal</AssemblyName>
-        <Version>4.15.0.4</Version>
+        <Version>4.15.0.5</Version>
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
