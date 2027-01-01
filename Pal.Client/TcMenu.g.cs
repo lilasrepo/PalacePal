@@ -9,8 +9,8 @@ internal static class TcMenu
     // property, English fallback, zh-TW
     private static readonly string[][] Texts =
     {
-        new[] { "Punchline", "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.", "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。" },
-        new[] { "Description", "Shows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.", "顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。\n\n需要 Splatoon 才能在畫面上顯示標記。" },
+        new[] { "Punchline", "No longer updated, to be removed with API14. Please switch to Palantir.", "已停止更新，API14 改版時移除，請改用 Palantir。" },
+        new[] { "Description", "No longer updated. It will be removed from this repository with the API14 update. Please switch to its successor, Palantir.\n\nShows possible trap & Accursed Hoard locations in Palace of The Dead, Heaven on High, and Eureka Orthos.\n\nThis plugin requires Splatoon in order to render various draws on the screen.", "已停止更新，API14 改版時會從這個存放庫移除。請改用後繼插件 Palantir。\n\n顯示死者宮殿、天之御柱與正統優雷卡中，陷阱與埋藏寶藏可能出現的位置。\n\n需要 Splatoon 才能在畫面上顯示標記。" },
     };
 
     private static readonly string?[] Original = new string?[Texts.Length];

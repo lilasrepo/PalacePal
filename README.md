@@ -34,6 +34,8 @@
 |---|---|
 | `/pal` | 開啟設定 |
 
+**注意**：已停止更新，API14 改版時會從這個存放庫移除，請改用 [Palantir](https://github.com/lilasrepo/Palantir)。
+
 ## 問題回報
 
 請到 [DalamudPlugins 的 Issues](https://github.com/lilasrepo/DalamudPlugins/issues) 回報，**不要回報給原作者**。
